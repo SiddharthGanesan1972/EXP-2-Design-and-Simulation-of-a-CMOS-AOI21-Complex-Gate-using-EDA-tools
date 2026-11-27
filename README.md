@@ -1,4 +1,4 @@
-# Ex No: 02 - Design-and-Simulation-of-a-CMOS-AOI21-Complex-Gate-using-EDA-tools
+ Ex No: 02 - Design-and-Simulation-of-a-CMOS-AOI21-Complex-Gate-using-EDA-tools
 
 
 ## Aim
@@ -79,13 +79,3 @@ To design and simulate Y=(A+BC)' circuit using Synopsys EDA tools, analyze its e
 
 1.	Successfully designed the CMOS logic schematic using Synopsys EDA tools.
 2.	The circuit functionality was verified using transient analysis by applying different combinations of input signals A, B and C. The simulated output response was found to match the expected truth table.
-
-
-
-
-
-
-
-
-
-
